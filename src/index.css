@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap');
+
+:root {
+  --dark-color: #19283f;
+  --alt-dark-color: #3f68a4;
+  --green-color: #33d1cc;
+  --red-color: #ff3150;
+  --yallo-color: #ffc400;
+  --section-color: #eff7fa;
+  
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  margin: auto;
+}
+
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Import the fixed CSS for the original Bootstrap version */
+@import url('../css/style.css');
